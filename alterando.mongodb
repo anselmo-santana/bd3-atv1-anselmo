@@ -1,0 +1,10 @@
+const database = 'BD3-NoSQL-AtlasMongoDB';
+
+const collection = 'BD3-NoSQL-ATV1';
+
+use(database);
+
+db['BD3-NoSQL-ATV1'].update(
+    {cod_aluno: 'A001'},
+    {$set: {nome: 'Cleber Serafim Araújo', cpf: '111.111.111.00', rg: '11.111.111-0'}}
+);

@@ -1,0 +1,11 @@
+const database = 'BD3-NoSQL-AtlasMongoDB';
+
+const collection = 'BD3-NoSQL-ATV1';
+
+use(database);
+
+/* Listagem de todos os alunos */
+/* db['BD3-NoSQL-ATV1'].find(); */
+
+/* Listagem de um aluno pelo cpf */
+db['BD3-NoSQL-ATV1'].find({"cpf":"123.456.789-00"}, {cod_aluno:0, _id:0});
