@@ -6,5 +6,5 @@ use(database);
 
 db['BD3-NoSQL-ATV1'].update(
     {cod_aluno: 'A001'},
-    {$set: {nome: 'Cleber Serafim Araújo', cpf: '111.111.111.00', rg: '11.111.111-0'}}
+    {$set: {nome: 'Anselmo Santana', cpf: '345.567.666.00', rg: '11.333.111-0'}}
 );
